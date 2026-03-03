@@ -1,0 +1,5 @@
+{
+    "bloc.newBlocTemplate.type": "freezed",
+    "bloc.newBlocTemplate.useSealedClasses": true,
+    "deno.enable": true
+}
